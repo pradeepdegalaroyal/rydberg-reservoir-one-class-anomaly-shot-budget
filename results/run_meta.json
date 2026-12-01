@@ -1,0 +1,25 @@
+{
+  "timings": {
+    "e1_s": 609,
+    "e2_s": 776,
+    "e3_s": 79,
+    "e4_s": 54.4,
+    "total_s": 1518.4
+  },
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "reservoir_defaults": {
+    "n_atoms": 8,
+    "v_nn": 2.0,
+    "delta_scale": 2.0,
+    "times": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "dt": 0.01,
+    "correlators": true,
+    "extra": {}
+  },
+  "quick": false,
+  "note": "e1-e3 timings from file modification times of the first pass (it was stopped by a 25-min process limit during e4); e4 rerun with --resume"
+}

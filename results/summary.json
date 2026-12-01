@@ -1,0 +1,208 @@
+{
+  "e1_dataset_mean": {
+    "n=4|ablation_density_only": [
+      0.8926,
+      0.0174
+    ],
+    "n=4|ablation_no_interaction": [
+      0.8934,
+      0.0213
+    ],
+    "n=4|isolation_forest": [
+      0.8696,
+      0.0165
+    ],
+    "n=4|quantum_kernel_ocsvm": [
+      0.8138,
+      0.0112
+    ],
+    "n=4|random_fourier": [
+      0.9349,
+      0.0121
+    ],
+    "n=4|raw_mahalanobis": [
+      0.8218,
+      0.0121
+    ],
+    "n=4|raw_ocsvm_rbf": [
+      0.8479,
+      0.0123
+    ],
+    "n=4|rydberg_reservoir": [
+      0.9261,
+      0.0151
+    ],
+    "n=6|ablation_density_only": [
+      0.9106,
+      0.0188
+    ],
+    "n=6|ablation_no_interaction": [
+      0.9109,
+      0.0149
+    ],
+    "n=6|isolation_forest": [
+      0.875,
+      0.0189
+    ],
+    "n=6|quantum_kernel_ocsvm": [
+      0.8775,
+      0.025
+    ],
+    "n=6|random_fourier": [
+      0.9526,
+      0.0136
+    ],
+    "n=6|raw_mahalanobis": [
+      0.8403,
+      0.0129
+    ],
+    "n=6|raw_ocsvm_rbf": [
+      0.8728,
+      0.0189
+    ],
+    "n=6|rydberg_reservoir": [
+      0.9385,
+      0.0156
+    ],
+    "n=8|ablation_density_only": [
+      0.9113,
+      0.0148
+    ],
+    "n=8|ablation_no_interaction": [
+      0.9095,
+      0.0135
+    ],
+    "n=8|isolation_forest": [
+      0.8636,
+      0.0212
+    ],
+    "n=8|quantum_kernel_ocsvm": [
+      0.8821,
+      0.0189
+    ],
+    "n=8|random_fourier": [
+      0.9477,
+      0.0139
+    ],
+    "n=8|raw_mahalanobis": [
+      0.843,
+      0.0154
+    ],
+    "n=8|raw_ocsvm_rbf": [
+      0.8728,
+      0.0111
+    ],
+    "n=8|rydberg_reservoir": [
+      0.9371,
+      0.0129
+    ],
+    "n=10|ablation_density_only": [
+      0.8986,
+      0.0161
+    ],
+    "n=10|ablation_no_interaction": [
+      0.895,
+      0.0142
+    ],
+    "n=10|isolation_forest": [
+      0.857,
+      0.0222
+    ],
+    "n=10|quantum_kernel_ocsvm": [
+      0.8728,
+      0.021
+    ],
+    "n=10|random_fourier": [
+      0.9385,
+      0.0138
+    ],
+    "n=10|raw_mahalanobis": [
+      0.8388,
+      0.0163
+    ],
+    "n=10|raw_ocsvm_rbf": [
+      0.8585,
+      0.0139
+    ],
+    "n=10|rydberg_reservoir": [
+      0.9209,
+      0.0146
+    ]
+  },
+  "e1_paired_overall": {
+    "reservoir_minus_no_interaction": [
+      0.0284,
+      0.0603
+    ],
+    "reservoir_minus_density_only": [
+      0.0274,
+      0.0467
+    ],
+    "reservoir_minus_best_classical": [
+      -0.0187,
+      0.0207
+    ],
+    "reservoir_minus_quantum_kernel": [
+      0.0691,
+      0.1087
+    ]
+  },
+  "e1_wins_vs_no_interaction": 40,
+  "e1_cells": 80,
+  "e2_best": {
+    "v_nn": 8.0,
+    "t_max": 1.5
+  },
+  "e2_best_auroc": 0.95,
+  "e2_v0_row_max": 0.914,
+  "e2_default_like": 0.9391,
+  "e3_exact_mean": 0.9412,
+  "e3_table": {
+    "shots=30|eps=0.0": 0.7807,
+    "shots=30|eps=0.01": 0.7775,
+    "shots=30|eps=0.03": 0.7437,
+    "shots=30|eps=0.05": 0.7716,
+    "shots=30|eps=0.1": 0.7137,
+    "shots=100|eps=0.0": 0.8701,
+    "shots=100|eps=0.01": 0.8629,
+    "shots=100|eps=0.03": 0.8575,
+    "shots=100|eps=0.05": 0.8451,
+    "shots=100|eps=0.1": 0.8265,
+    "shots=300|eps=0.0": 0.9037,
+    "shots=300|eps=0.01": 0.9004,
+    "shots=300|eps=0.03": 0.8963,
+    "shots=300|eps=0.05": 0.8832,
+    "shots=300|eps=0.1": 0.882,
+    "shots=1000|eps=0.0": 0.9183,
+    "shots=1000|eps=0.01": 0.9248,
+    "shots=1000|eps=0.03": 0.9173,
+    "shots=1000|eps=0.05": 0.9163,
+    "shots=1000|eps=0.1": 0.9103,
+    "shots=3000|eps=0.0": 0.9321,
+    "shots=3000|eps=0.01": 0.9288,
+    "shots=3000|eps=0.03": 0.928,
+    "shots=3000|eps=0.05": 0.9272,
+    "shots=3000|eps=0.1": 0.9225,
+    "shots=10000|eps=0.0": 0.936,
+    "shots=10000|eps=0.01": 0.9358,
+    "shots=10000|eps=0.03": 0.9356,
+    "shots=10000|eps=0.05": 0.9325,
+    "shots=10000|eps=0.1": 0.9336
+  },
+  "e4_fits": {
+    "rydberg_reservoir": {
+      "slope": -0.588,
+      "n_points": 7,
+      "min_total_shots_within_0.01": 3037500.0,
+      "min_shots_per_circuit_within_0.01": 3000,
+      "circuits": 1012.5
+    },
+    "quantum_kernel_ocsvm": {
+      "slope": -0.691,
+      "n_points": 5,
+      "min_total_shots_within_0.01": 4598150.0,
+      "min_shots_per_circuit_within_0.01": 100,
+      "circuits": 45981.5
+    }
+  }
+}

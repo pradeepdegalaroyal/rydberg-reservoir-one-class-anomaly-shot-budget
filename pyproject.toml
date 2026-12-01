@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rydberg-reservoir-ad"
+version = "0.1.0"
+description = "Rydberg-atom quantum reservoir features for one-class anomaly detection: a shot-aware simulation benchmark"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Degala Chenchupradeep" }]
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "scikit-learn", "matplotlib", "torch"]
+
+[project.optional-dependencies]
+test = ["pytest", "qiskit"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

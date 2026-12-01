@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Rydberg-Array Quantum Reservoir Features for One-Class Anomaly Detection: An Ablated, Shot-Accounted Simulation Benchmark"
+authors:
+  - family-names: "Chenchupradeep"
+    given-names: "Degala"
+version: "0.1.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/pradeepdegalaroyal/rydberg-reservoir-one-class-anomaly-shot-budget"
+keywords:
+  - quantum reservoir computing
+  - neutral atoms
+  - Rydberg arrays
+  - anomaly detection
+  - quantum kernels

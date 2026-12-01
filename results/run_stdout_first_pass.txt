@@ -1,0 +1,26 @@
+  E1 breast_cancer n=4 done
+  E1 breast_cancer n=6 done
+  E1 breast_cancer n=8 done
+  E1 breast_cancer n=10 done
+  E1 digits n=4 done
+  E1 digits n=6 done
+  E1 digits n=8 done
+  E1 digits n=10 done
+  E1 wine n=4 done
+  E1 wine n=6 done
+  E1 wine n=8 done
+  E1 wine n=10 done
+  E1 manifold n=4 done
+  E1 manifold n=6 done
+  E1 manifold n=8 done
+  E1 manifold n=10 done
+  E2 breast_cancer done
+  E2 digits done
+  E2 wine done
+  E2 manifold done
+  E3 breast_cancer done
+  E3 digits done
+  E3 wine done
+  E3 manifold done
+  E4 breast_cancer done
+  E4 digits done

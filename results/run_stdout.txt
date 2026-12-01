@@ -1,0 +1,8 @@
+  e1: e1_main.csv exists, skipped (--resume)
+  e2: e2_physics_heatmap.csv exists, skipped (--resume)
+  e3: e3_noise_heatmap.csv exists, skipped (--resume)
+  E4 breast_cancer done
+  E4 digits done
+  E4 wine done
+  E4 manifold done
+done in 64.8 s

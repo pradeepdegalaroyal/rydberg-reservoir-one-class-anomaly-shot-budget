@@ -1,0 +1,36 @@
+{"title": "Rydberg reservoir anomaly benchmark",
+ "direction": "TB",
+ "layers": [
+  {"name": "Inputs", "nodes": [
+    {"id": "d", "label": "Bundled datasets", "kind": "cylinder"},
+    {"id": "cfg", "label": "Reservoir config", "kind": "document"}]},
+  {"name": "Preprocessing", "nodes": [
+    {"id": "prep", "label": "Split, scale, PCA", "kind": "rounded"},
+    {"id": "z", "label": "Scaled inputs", "kind": "cylinder"}]},
+  {"name": "Feature maps", "nodes": [
+    {"id": "res", "label": "Rydberg split-step simulator", "kind": "hexagon"},
+    {"id": "shots", "label": "Shot and readout sampler", "kind": "parallelogram"},
+    {"id": "qk", "label": "ZZ fidelity kernel", "kind": "hexagon"},
+    {"id": "cl", "label": "Classical feature maps", "kind": "rectangle"}]},
+  {"name": "Detection", "nodes": [
+    {"id": "det", "label": "One-class detectors", "kind": "rounded"},
+    {"id": "csv", "label": "Results CSV and JSON", "kind": "cylinder"}]},
+  {"name": "Outputs", "nodes": [
+    {"id": "an", "label": "Analysis script", "kind": "rounded"},
+    {"id": "fig", "label": "Figures", "kind": "document"}]}
+ ],
+ "edges": [
+  {"from": "d", "to": "prep", "label": "samples"},
+  {"from": "prep", "to": "z"},
+  {"from": "prep", "to": "cl", "label": "inputs"},
+  {"from": "z", "to": "res", "label": "detunings"},
+  {"from": "z", "to": "qk", "label": "angles"},
+  {"from": "cfg", "to": "res", "label": "physics"},
+  {"from": "res", "to": "shots", "label": "probabilities"},
+  {"from": "shots", "to": "det", "label": "features"},
+  {"from": "qk", "to": "det", "label": "Gram matrix"},
+  {"from": "cl", "to": "det", "label": "features"},
+  {"from": "det", "to": "csv", "label": "AUROC"},
+  {"from": "csv", "to": "an"},
+  {"from": "an", "to": "fig"}
+ ]}
